@@ -1,0 +1,20 @@
+== 1. Lean: compile the file and print the axioms
+⚠ [18250/18252] Built CompactToClosed (7.3s)
+warning: CompactToClosed.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+info: CompactToClosed.lean:482:0: 'selectionsExtend_compact_closed_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CompactToClosed.lean:483:0: 'question_26' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CompactToClosed.lean:484:0: 'question_27' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CompactToClosed.lean:485:0: 'question_28' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CompactToClosed.lean:486:0: 'question_29' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CompactToClosed.lean:487:0: 'question_30' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CompactToClosed.lean:488:0: 'question_31' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CompactToClosed.lean:489:0: 'question_32' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CompactToClosed.lean:490:0: 'question_33' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [18251/18252] Ran CompactToClosed:irArts
+warning: CompactToClosed.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+Build completed successfully (18252 jobs).
+== 2. Lean's own kernel again, reading the compiled file (leanchecker-paranoid)
+accepted
+== 3. nanoda, an independent kernel written in Rust, on the exported proof
+Checked 8049 declarations with no errors
+The statements as nanoda reads them are in check/nanoda_statements.txt
